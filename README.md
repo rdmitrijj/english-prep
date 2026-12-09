@@ -5,3 +5,6 @@
 ## Personally for me
 
 02.11 - Writing 1 & 2 is Band 5
+
+09.12 - Reading 7.0 Band
+09.12 - Listening 6.0 Band
