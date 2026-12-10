@@ -4,6 +4,8 @@
 
 ## Personally for me
 
+**Goal - Oerall at least 7.0 Band**
+
 02.11 - Writing 1 & 2 is Band 5
 
 09.12 - Reading 7.0 Band
